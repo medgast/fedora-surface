@@ -3,9 +3,7 @@
 version: 1
 
 name: fedora-silverblue-surface
-
 description: Ein angepasstes Fedora-Silverblue-Image für Microsoft-Surface-Geräte mit linux-surface-Kernel.
-
 base-image: quay.io/fedora/fedora-silverblue
 image-version: 45
 
@@ -26,3 +24,4 @@ modules:
             new: libwacom-surface
           - old: libwacom-date
             new: libwacom-surface-data
+
